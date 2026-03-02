@@ -17,7 +17,7 @@ Highly experienced and versatile software engineer with over 15 years in the ind
 - **DevOps & Cloud:** AWS (EC2, S3, RDS, VPC, IAM, SNS, SQS, Lambda, ECS), Azure (Conceptual), Infrastructure as Code (Terraform), CI/CD (Jenkins, Azure DevOps), Docker, Kubernetes (Basic), Git, Bash Scripting
 - **Databases:** PostgreSQL, MySQL, ElasticSearch, SQL (T-SQL), Redis, MongoDB (Conceptual)
 - **Development Methods:** Agile, SAFe, Scrum, Kanban, Jira, Confluence
-- **Other:** Functional Programming, Open Source, Technical Leadership, System Architecture, Network Configuration (Conceptual), Security & Compliance
+- **Other:** Functional Programming, Generative AI (LLM APIs, Prompt Engineering), Open Source, Technical Leadership, System Architecture, Network Configuration (Conceptual), Security & Compliance
 
 ## PROFESSIONAL EXPERIENCE
 
@@ -57,6 +57,13 @@ _August 2002 – September 2012_
 - Maintained and extended complex systems in a highly regulated financial environment handling sensitive personal data.
 - Worked across multiple platforms, contributing to both backend (C#/.NET) and integration with administrative systems.
 - Focused on long-term system stability, security, compliance, and maintainability.
+
+### Independent Project Work – Python & Generative AI
+
+_February 2026_
+
+- Built and tested a Python-based generative AI prototype to help aphasia patients retrain language skills through guided, adaptive exercises.
+- Focused on prompt design, LLM API integration, and practical tooling to support accessible language rehabilitation workflows.
 
 ## OPEN SOURCE PROJECTS
 
